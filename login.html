@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Masuk - Puskesmas Sehat</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="auth-page">
+    <div class="auth-panel">
+      <h1>Masuk</h1>
+      <p>Gunakan email dan kata sandi Anda untuk mengakses layanan pendaftaran.</p>
+      <form id="loginForm">
+        <label>Email</label>
+        <input type="email" id="loginEmail" required placeholder="email@example.com" />
+        <label>Kata Sandi</label>
+        <input type="password" id="loginPassword" required placeholder="Masukkan kata sandi" />
+        <button type="submit">Masuk</button>
+      </form>
+      <p class="hint">Belum punya akun? <a href="register.html">Daftar sekarang</a></p>
+      <p class="message" id="loginMessage"></p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

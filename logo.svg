@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="logoTitle logoDesc">
+  <title id="logoTitle">Logo Puskesmas Kesehatan Uisu</title>
+  <desc id="logoDesc">Simbol palang kesehatan hijau</desc>
+  <rect width="120" height="120" rx="24" fill="#e9f7ee" />
+  <g transform="translate(30 30)">
+    <rect x="20" y="0" width="20" height="60" rx="10" fill="#2f7d4d" />
+    <rect x="0" y="20" width="60" height="20" rx="10" fill="#2f7d4d" />
+  </g>
+  <circle cx="60" cy="60" r="58" fill="none" stroke="#2f7d4d" stroke-width="4" opacity="0.15" />
+</svg>

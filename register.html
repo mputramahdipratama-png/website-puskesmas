@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daftar - Puskesmas Sehat</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="auth-page">
+    <div class="auth-panel">
+      <h1>Daftar Antrean</h1>
+      <p>Isi data Anda untuk mendapatkan nomor antrean layanan Puskesmas.</p>
+      <form id="registerForm">
+        <label>Nama Lengkap</label>
+        <input type="text" id="fullName" required placeholder="Nama Anda" />
+        <label>Email</label>
+        <input type="email" id="registerEmail" required placeholder="email@example.com" />
+        <label>No. Telepon</label>
+        <input type="tel" id="phone" required placeholder="08xxxxxxxxxx" />
+        <label>Layanan</label>
+        <select id="service" required>
+          <option value="">Pilih layanan</option>
+          <option value="Poli Umum">Poli Umum</option>
+          <option value="Imunisasi">Imunisasi</option>
+          <option value="KIA">KIA</option>
+          <option value="Gigi">Gigi</option>
+        </select>
+        <button type="submit">Dapatkan Nomor Antrean</button>
+      </form>
+      <p class="hint">Sudah punya akun? <a href="login.html">Masuk</a></p>
+      <p class="message" id="registerMessage"></p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

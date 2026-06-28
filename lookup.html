@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cek Nomor Antrean - Puskesmas Sehat</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="auth-page">
+    <div class="auth-panel">
+      <h1>Cek Nomor Antrean</h1>
+      <p>Masukkan email atau nomor telepon yang digunakan saat daftar untuk melihat nomor antrean Anda.</p>
+      <form id="lookupForm">
+        <label>Email atau No. Telepon</label>
+        <input type="text" id="lookupKey" required placeholder="email@example.com atau 08xxxxxxxxxx" />
+        <button type="submit">Cari Nomor Antrean</button>
+      </form>
+      <div class="message" id="lookupResult"></div>
+      <p class="hint">Sudah daftar? <a href="register.html">Daftar ulang</a> atau <a href="index.html">kembali ke beranda</a>.</p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

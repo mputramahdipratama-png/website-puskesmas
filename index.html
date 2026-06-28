@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Puskesmas Sehat - Beranda</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <img class="sidebar-logo" src="logo.svg" alt="Logo Puskesmas Kesehatan Uisu" />
+        <div>
+          <strong>Puskesmas Kesehatan Uisu</strong>
+          <span>Selamat datang</span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a class="active" href="index.html"><span class="icon">🏠</span>Beranda</a>
+        <a href="register.html"><span class="icon">📝</span>Pendaftaran Online</a>
+        <a href="lookup.html"><span class="icon">📋</span>Cek Antrean</a>
+        <a href="#"><span class="icon">🕘</span>Riwayat Kunjungan</a>
+        <a href="#"><span class="icon">👨‍⚕️</span>Jadwal Dokter</a>
+        <a href="#"><span class="icon">ℹ️</span>Informasi</a>
+        <a href="#"><span class="icon">🔔</span>Notifikasi</a>
+        <a href="#"><span class="icon">⚙️</span>Pengaturan</a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <p class="sidebar-help-title">Butuh Bantuan?</p>
+        <p class="sidebar-help-text">Hubungi petugas jika ada masalah atau informasi tambahan.</p>
+        <a class="button secondary" href="#">Hubungi kami</a>
+      </div>
+    </aside>
+
+    <main class="content">
+      <header class="topbar">
+        <div>
+          <p class="small-label">Puskesmas Kesehatan Uisu</p>
+          <h1>Hallo, Bapak/Ibu!</h1>
+          <p class="topbar-subtitle">Selamat datang kembali</p>
+        </div>
+        <div class="topbar-actions">
+          <button class="icon-button">🔔</button>
+          <a class="logout-link" href="#">keluar</a>
+        </div>
+      </header>
+
+      <section class="hero-section">
+        <div class="hero-card">
+          <div class="hero-copy">
+            <h2>Layanan Kesehatan, Lebih Mudah dan Dekat</h2>
+            <p>pendaftaran online, cek antrean, dan informasi layanan kesehatan kini bisa diakses dengan mudah.</p>
+            <div class="hero-buttons">
+              <a class="button" href="register.html">Daftar Sekarang</a>
+              <a class="button secondary" href="lookup.html">Cek Antrean</a>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="hero-illustration"></div>
+          </div>
+        </div>
+
+        <div class="sidebar-panel">
+          <div class="panel-card">
+            <h3>Pendaftaran online</h3>
+            <p>Isi data singkat dan dapatkan nomor antrean dengan cepat.</p>
+            <form action="register.html">
+              <label>pilih poli</label>
+              <select>
+                <option>Poli Umum</option>
+                <option>Imunisasi</option>
+                <option>Gigi</option>
+                <option>KIA</option>
+              </select>
+              <label>pilih dokter</label>
+              <select>
+                <option>Dr. Andi</option>
+                <option>Dr. Budi</option>
+              </select>
+              <label>pilih tanggal</label>
+              <select>
+                <option>hari ini</option>
+                <option>besok</option>
+              </select>
+              <label>pilih jam</label>
+              <select>
+                <option>08:00 - 09:00</option>
+                <option>09:00 - 10:00</option>
+              </select>
+              <button class="button" type="submit">Daftar sekarang</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="feature-grid">
+        <article class="feature-card">
+          <span class="feature-icon">🏥</span>
+          <h3>Pendaftaran online</h3>
+          <p>Daftar layanan Puskesmas tanpa antre langsung.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon">📋</span>
+          <h3>Cek Antrean</h3>
+          <p>Lihat nomor antrean terbaru dan perkembangan antrian.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon">📁</span>
+          <h3>Riwayat Kunjungan</h3>
+          <p>Rekam medis dan kunjungan Anda tersaji rapi.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon">🩺</span>
+          <h3>Jadwal Dokter</h3>
+          <p>Informasi jadwal dokter dan layanan medis.</p>
+        </article>
+      </section>
+
+      <section class="status-section">
+        <div class="info-highlights">
+          <article class="info-block">
+            <span class="info-title">Ayo Vaksinasi Anak Usia Sekolah</span>
+            <p>Ayo lengkapi vaksinasi anak Anda.</p>
+          </article>
+          <article class="info-block">
+            <span class="info-title">cek kesehatan gratis</span>
+            <p>dapatkan layanan cek kesehatan gratis.</p>
+          </article>
+          <article class="info-block">
+            <span class="info-title">Jam Operasional</span>
+            <p>puskesmas buka setiap hari senin-sabtu pukul 08.00 - 14.00 WIB</p>
+          </article>
+        </div>
+
+        <aside class="queue-status-card">
+          <div class="status-header">
+            <span>Status Antrean Hari Ini</span>
+            <a href="#">Lihat Semua</a>
+          </div>
+          <div class="status-row">
+            <span>Poli umum</span>
+            <strong>A-023</strong>
+          </div>
+          <div class="status-row">
+            <span>Poli gigi</span>
+            <strong>B-017</strong>
+          </div>
+          <div class="status-row">
+            <span>Poli KIA</span>
+            <strong>C-006</strong>
+          </div>
+          <div class="status-footer">
+            <span>Terakhir diperbarui: 22 Mei 2024, 08.45 WIB</span>
+            <button class="button secondary small">Refresh</button>
+          </div>
+        </aside>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
